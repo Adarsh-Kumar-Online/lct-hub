@@ -10,6 +10,7 @@
 - **Institution:** Sushila Devi Bansal College of Technology
 - **Department:** Computer Science & Engineering (CSE)
 - **Class / Semester:** CS-A, 5th Semester
+- **Live Web App (Vercel):** https://lcthub.vercel.app/
 - **GitHub Repository:** https://github.com/Adarsh-Kumar-Online/lct-hub
 - **Live Networks:** Ethereum Sepolia (`chainId: 11155111`) & Hardhat Local (`chainId: 31337`)
 
@@ -206,7 +207,11 @@ Open **`http://localhost:3000`** in your browser *(or run `npx http-server front
 
 ## Ethereum Sepolia Deployment & Static Hosting
 
-The contract is deployed to **Ethereum Sepolia (`11155111`)** at [`0xbD18c1B2CF220B7557a2857543d363546F2c2D10`](https://sepolia.etherscan.io/address/0xbD18c1B2CF220B7557a2857543d363546F2c2D10). To redeploy on your own wallet:
+- **Live Website:** https://lcthub.vercel.app/
+- **Contract Address (Sepolia):** [`0xbD18c1B2CF220B7557a2857543d363546F2c2D10`](https://sepolia.etherscan.io/address/0xbD18c1B2CF220B7557a2857543d363546F2c2D10)
+- **Deploy Transaction:** [`0x045b1ea92cde08e3a5994ba5223d56673c17e26a990fe091aacb987415bc8af1`](https://sepolia.etherscan.io/tx/0x045b1ea92cde08e3a5994ba5223d56673c17e26a990fe091aacb987415bc8af1) (Block `12436224`)
+
+To redeploy on your own wallet:
 
 1. Copy `.env.example` to `.env` and populate `SEPOLIA_RPC_URL` and a dedicated testnet-only `SEPOLIA_PRIVATE_KEY`.
 2. Run `npm run compile` and `npm run deploy:sepolia` (`frontend/config/contract-config.js` updates automatically while preserving `31337`).
